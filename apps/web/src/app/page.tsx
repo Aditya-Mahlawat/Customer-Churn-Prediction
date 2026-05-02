@@ -1,7 +1,7 @@
 "use client"
 import { useState } from 'react'
 
-const API = 'http://localhost:8001'
+const API = 'http://localhost:8002'
 
 const defaultCustomer = {
   billing_amount: 50.0,
